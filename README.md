@@ -5,7 +5,7 @@ This is a school project and only meant to be viewed by peers of the same tech c
 
 To load Story Planet, you must use XAMPP Control Panel and use APACHE. You must then load the folder where the files of codes of Story Planet are in using APACHE (it may differ per device). Once the folder is loaded through the localhost XAMPP and APACHE makes (you must click on "Admin" on Apache for this), you must then import the database to properly load Story Planet. Failure to do so, will not give you access to Story Planet.
 
-If MySQL in the XAMPP control panel is on, click on its "Admin", and PHPMyAdmin will open. Import the database by either clicking on "Import", or copying the entire code inside of the story_planet.sql file, and pasting it in the SQL tab at the top. If there are no grammar, PHPMyAdmin will fully execute the command, and you will get the database needed to load Story Planet.
+If MySQL in the XAMPP control panel is on, click on its "Admin", and PHPMyAdmin will open. Import the database by either clicking on "Import", or copying the entire code inside of the story_planet.sql file, and pasting it in the SQL tab at the top. If there are no grammar or syntax issues, PHPMyAdmin will fully execute the command, and you will get the database needed to load Story Planet.
 
 The password of the Admin as well as every new registered user, is censored with a hash, but the password itself does work. To get access to the Admin account, you must log in as "AdminOne", with its password being "AdminOne1". Unlike regular users, who will only be able to add and read stories, the Admin has access to an admin panel in the index page (overview), and is capable of deleting users and stories, as well as edit stories.
 
