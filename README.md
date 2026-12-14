@@ -1,7 +1,7 @@
 # Story-Planet
 A library of stories users can add and read.
 
-This is a school project and only meant to be viewed by peers of the same tech campus I am from (ROC Midden Nederland). To get access to Story Planet on your own pc or laptop, you must manually download the files and keep them in the same map, otherwise it will not work. The JPG image included in the map must be included as well.
+This is a school project and only meant to be viewed by peers of the same tech campus I am from (ROC Midden Nederland). To get access to Story Planet on your own pc or laptop, you must manually download the files and keep them in the same folder, otherwise it will not work. The JPG image included in the map must be included as well.
 
 To load Story Planet, you must use XAMPP Control Panel and use APACHE. You must then load the folder where the files of codes of Story Planet are in using APACHE (it may differ per device). Once the folder is loaded through the localhost XAMPP and APACHE makes (you must click on "Admin" on Apache for this), you must then import the database to properly load Story Planet. Failure to do so, will not give you access to Story Planet.
 
